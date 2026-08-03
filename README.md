@@ -1,0 +1,2 @@
+# metadata
+FiveM Scripts Metadata
